@@ -4,13 +4,13 @@ import { Users, Search, Bell, User } from "lucide-react";
 
 const Navbar = () => {
   return (
-    <nav className="sticky top-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border shadow-sm">
+    <nav className="sticky top-0 z-50 bg-card/95 backdrop-blur-sm border-b border-border shadow-sm">
       <div className="container mx-auto px-4 h-16 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-2 group">
-          <div className="h-10 w-10 rounded-lg bg-gradient-primary flex items-center justify-center shadow-md group-hover:shadow-glow transition-all duration-300">
+          <div className="h-10 w-10 rounded-lg bg-gradient-primary flex items-center justify-center shadow-md group-hover:shadow-lg transition-all duration-300">
             <Users className="h-6 w-6 text-primary-foreground" />
           </div>
-          <span className="text-xl font-bold bg-gradient-primary bg-clip-text text-transparent">
+          <span className="text-xl font-bold font-heading text-primary">
             AlmaConnect
           </span>
         </Link>
@@ -41,7 +41,7 @@ const Navbar = () => {
           <Button variant="ghost" size="icon">
             <User className="h-5 w-5" />
           </Button>
-          <Button asChild variant="gradient" size="sm" className="hidden md:flex">
+          <Button asChild variant="secondary" size="sm" className="hidden md:flex font-medium">
             <Link to="/login">Sign In</Link>
           </Button>
         </div>

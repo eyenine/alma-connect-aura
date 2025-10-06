@@ -56,7 +56,7 @@ const Feed = () => {
                     Video
                   </Button>
                 </div>
-                <Button variant="gradient" size="sm">Post</Button>
+                <Button variant="secondary" size="sm">Post</Button>
               </div>
             </div>
           </div>

@@ -8,105 +8,115 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 230 25% 15%;
+    --background: 210 20% 98%;
+    --foreground: 215 25% 20%;
 
     --card: 0 0% 100%;
-    --card-foreground: 230 25% 15%;
+    --card-foreground: 215 25% 20%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 230 25% 15%;
+    --popover-foreground: 215 25% 20%;
 
-    --primary: 230 60% 40%;
+    --primary: 212 58% 23%;
     --primary-foreground: 0 0% 100%;
-    --primary-hover: 230 65% 35%;
-    --primary-glow: 230 80% 60%;
+    --primary-hover: 212 62% 20%;
+    --primary-light: 212 40% 85%;
 
-    --secondary: 220 15% 96%;
-    --secondary-foreground: 230 25% 15%;
+    --secondary: 32 89% 66%;
+    --secondary-foreground: 215 25% 20%;
+    --secondary-hover: 32 92% 60%;
+    --secondary-light: 32 70% 90%;
 
-    --muted: 220 15% 96%;
-    --muted-foreground: 230 10% 45%;
+    --muted: 210 20% 96%;
+    --muted-foreground: 215 15% 45%;
 
-    --accent: 270 60% 55%;
+    --accent: 176 50% 47%;
     --accent-foreground: 0 0% 100%;
-    --accent-hover: 270 65% 50%;
+    --accent-hover: 176 55% 42%;
+    --accent-light: 176 40% 90%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 220 15% 90%;
-    --input: 220 15% 90%;
-    --ring: 230 60% 40%;
+    --border: 215 20% 90%;
+    --input: 215 20% 90%;
+    --ring: 212 58% 23%;
 
     --radius: 0.75rem;
 
-    --gradient-primary: linear-gradient(135deg, hsl(230 60% 40%), hsl(270 60% 55%));
-    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%), hsl(220 15% 98%));
+    --gradient-primary: linear-gradient(135deg, hsl(212 58% 23%), hsl(212 55% 30%));
+    --gradient-hero: linear-gradient(135deg, hsl(212 58% 23% / 0.95), hsl(176 50% 47% / 0.85));
+    --gradient-accent: linear-gradient(135deg, hsl(32 89% 66%), hsl(32 85% 70%));
+    --gradient-subtle: linear-gradient(180deg, hsl(210 20% 98%), hsl(0 0% 100%));
     
-    --shadow-sm: 0 1px 2px 0 hsl(230 15% 15% / 0.05);
-    --shadow-md: 0 4px 6px -1px hsl(230 15% 15% / 0.1);
-    --shadow-lg: 0 10px 15px -3px hsl(230 15% 15% / 0.1);
-    --shadow-glow: 0 0 30px hsl(230 80% 60% / 0.3);
+    --shadow-sm: 0 1px 2px 0 hsl(215 25% 20% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(215 25% 20% / 0.08);
+    --shadow-lg: 0 10px 15px -3px hsl(215 25% 20% / 0.1);
+    --shadow-glow: 0 0 30px hsl(32 89% 66% / 0.3);
 
-    --sidebar-background: 230 30% 98%;
-    --sidebar-foreground: 230 25% 25%;
-    --sidebar-primary: 230 60% 40%;
+    --sidebar-background: 212 50% 98%;
+    --sidebar-foreground: 215 25% 25%;
+    --sidebar-primary: 212 58% 23%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 220 15% 95%;
-    --sidebar-accent-foreground: 230 25% 15%;
-    --sidebar-border: 220 15% 92%;
-    --sidebar-ring: 230 60% 40%;
+    --sidebar-accent: 210 20% 95%;
+    --sidebar-accent-foreground: 215 25% 20%;
+    --sidebar-border: 215 20% 92%;
+    --sidebar-ring: 212 58% 23%;
   }
 
   .dark {
-    --background: 230 25% 8%;
-    --foreground: 220 15% 95%;
+    --background: 215 30% 10%;
+    --foreground: 210 20% 95%;
 
-    --card: 230 20% 12%;
-    --card-foreground: 220 15% 95%;
+    --card: 215 25% 14%;
+    --card-foreground: 210 20% 95%;
 
-    --popover: 230 20% 12%;
-    --popover-foreground: 220 15% 95%;
+    --popover: 215 25% 14%;
+    --popover-foreground: 210 20% 95%;
 
-    --primary: 230 70% 55%;
+    --primary: 212 65% 55%;
     --primary-foreground: 0 0% 100%;
-    --primary-hover: 230 75% 60%;
-    --primary-glow: 230 80% 65%;
+    --primary-hover: 212 70% 60%;
+    --primary-light: 212 40% 25%;
 
-    --secondary: 230 15% 18%;
-    --secondary-foreground: 220 15% 95%;
+    --secondary: 32 85% 60%;
+    --secondary-foreground: 215 25% 15%;
+    --secondary-hover: 32 88% 55%;
+    --secondary-light: 32 50% 20%;
 
-    --muted: 230 15% 18%;
-    --muted-foreground: 220 10% 60%;
+    --muted: 215 25% 18%;
+    --muted-foreground: 215 15% 60%;
 
-    --accent: 270 65% 60%;
+    --accent: 176 55% 52%;
     --accent-foreground: 0 0% 100%;
-    --accent-hover: 270 70% 65%;
+    --accent-hover: 176 60% 57%;
+    --accent-light: 176 40% 20%;
 
     --destructive: 0 75% 55%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 230 15% 20%;
-    --input: 230 15% 20%;
-    --ring: 230 70% 55%;
+    --border: 215 25% 20%;
+    --input: 215 25% 20%;
+    --ring: 212 65% 55%;
 
-    --gradient-primary: linear-gradient(135deg, hsl(230 70% 55%), hsl(270 65% 60%));
-    --gradient-subtle: linear-gradient(180deg, hsl(230 25% 8%), hsl(230 20% 12%));
+    --gradient-primary: linear-gradient(135deg, hsl(212 65% 55%), hsl(212 60% 60%));
+    --gradient-hero: linear-gradient(135deg, hsl(212 65% 55% / 0.95), hsl(176 55% 52% / 0.85));
+    --gradient-accent: linear-gradient(135deg, hsl(32 85% 60%), hsl(32 80% 65%));
+    --gradient-subtle: linear-gradient(180deg, hsl(215 30% 10%), hsl(215 25% 14%));
     
     --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.3);
     --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.4);
     --shadow-lg: 0 10px 15px -3px hsl(0 0% 0% / 0.5);
-    --shadow-glow: 0 0 30px hsl(230 80% 65% / 0.4);
+    --shadow-glow: 0 0 30px hsl(32 85% 60% / 0.4);
 
-    --sidebar-background: 230 20% 10%;
-    --sidebar-foreground: 220 15% 90%;
-    --sidebar-primary: 230 70% 55%;
+    --sidebar-background: 215 25% 12%;
+    --sidebar-foreground: 210 20% 90%;
+    --sidebar-primary: 212 65% 55%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 230 15% 16%;
-    --sidebar-accent-foreground: 220 15% 90%;
-    --sidebar-border: 230 15% 18%;
-    --sidebar-ring: 230 70% 55%;
+    --sidebar-accent: 215 25% 16%;
+    --sidebar-accent-foreground: 210 20% 90%;
+    --sidebar-border: 215 25% 18%;
+    --sidebar-ring: 212 65% 55%;
   }
 }
 
@@ -117,5 +127,10 @@ All colors MUST be HSL.
 
   body {
     @apply bg-background text-foreground;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   }
 }

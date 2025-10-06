@@ -41,7 +41,7 @@ const Login = () => {
                 className="h-11"
               />
             </div>
-            <Button type="submit" className="w-full" size="lg" variant="gradient">
+            <Button type="submit" className="w-full" size="lg" variant="hero">
               Sign In
             </Button>
           </form>

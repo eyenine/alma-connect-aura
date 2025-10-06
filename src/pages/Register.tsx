@@ -63,7 +63,7 @@ const Register = () => {
                 className="h-11"
               />
             </div>
-            <Button type="submit" className="w-full" size="lg" variant="gradient">
+            <Button type="submit" className="w-full" size="lg" variant="hero">
               Create Account
             </Button>
           </form>

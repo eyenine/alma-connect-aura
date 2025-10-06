@@ -50,22 +50,22 @@ const Landing = () => {
             backgroundPosition: 'center',
           }}
         >
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/90 via-primary/80 to-accent/80" />
+          <div className="absolute inset-0 bg-gradient-hero" />
         </div>
         
         <div className="container relative z-10 mx-auto px-4 py-24 md:py-32">
           <div className="max-w-3xl mx-auto text-center animate-fade-in">
-            <h1 className="text-4xl md:text-6xl font-bold text-primary-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-6xl font-bold font-heading text-primary-foreground mb-6 leading-tight">
               Connect. Grow. Give Back.
             </h1>
-            <p className="text-lg md:text-xl text-primary-foreground/90 mb-8 leading-relaxed">
+            <p className="text-lg md:text-xl text-primary-foreground/90 mb-8 leading-relaxed font-sans">
               Join thousands of alumni building meaningful connections, advancing careers, and making an impact together.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button asChild size="xl" variant="accent" className="shadow-glow">
+              <Button asChild size="xl" variant="secondary" className="shadow-glow font-semibold">
                 <Link to="/register">Get Started</Link>
               </Button>
-              <Button asChild size="xl" variant="outline" className="bg-background/10 backdrop-blur-sm border-primary-foreground/20 text-primary-foreground hover:bg-background/20">
+              <Button asChild size="xl" variant="outline" className="bg-card/10 backdrop-blur-sm border-primary-foreground/20 text-primary-foreground hover:bg-card/20 font-medium">
                 <Link to="/login">Sign In</Link>
               </Button>
             </div>
@@ -77,8 +77,8 @@ const Landing = () => {
       <section className="py-20 bg-gradient-subtle">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16 animate-slide-up">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Everything You Need</h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold font-heading mb-4">Everything You Need</h2>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto font-sans">
               AlmaConnect provides all the tools you need to stay connected with your alumni network.
             </p>
           </div>
@@ -90,11 +90,11 @@ const Landing = () => {
                 className="p-6 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 bg-card border-border animate-scale-in"
                 style={{ animationDelay: `${index * 100}ms` }}
               >
-                <div className="h-12 w-12 rounded-lg bg-gradient-primary flex items-center justify-center mb-4 shadow-md">
+                <div className="h-12 w-12 rounded-lg bg-primary flex items-center justify-center mb-4 shadow-md">
                   <feature.icon className="h-6 w-6 text-primary-foreground" />
                 </div>
-                <h3 className="text-xl font-semibold mb-2">{feature.title}</h3>
-                <p className="text-muted-foreground">{feature.description}</p>
+                <h3 className="text-xl font-semibold font-heading mb-2">{feature.title}</h3>
+                <p className="text-muted-foreground font-sans">{feature.description}</p>
               </Card>
             ))}
           </div>
@@ -124,14 +124,14 @@ const Landing = () => {
       {/* CTA Section */}
       <section className="py-20 bg-gradient-subtle">
         <div className="container mx-auto px-4">
-          <Card className="max-w-4xl mx-auto p-12 text-center bg-gradient-primary shadow-glow">
-            <h2 className="text-3xl md:text-4xl font-bold text-primary-foreground mb-4">
+          <Card className="max-w-4xl mx-auto p-12 text-center bg-primary shadow-glow">
+            <h2 className="text-3xl md:text-4xl font-bold font-heading text-primary-foreground mb-4">
               Ready to Reconnect?
             </h2>
-            <p className="text-lg text-primary-foreground/90 mb-8">
+            <p className="text-lg text-primary-foreground/90 mb-8 font-sans">
               Join your alumni community today and start building meaningful connections.
             </p>
-            <Button asChild size="xl" variant="accent">
+            <Button asChild size="xl" variant="secondary">
               <Link to="/register">Create Your Profile</Link>
             </Button>
           </Card>
